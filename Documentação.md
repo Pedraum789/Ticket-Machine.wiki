@@ -1,9 +1,10 @@
 ## Ajustes feitos:
 
-- Linha 25, TicketMachine, estava com 1, ao invés de i -> Foi alterado para i
-- Linha 48, TicketMachine, estava imprimindo o salvo e não o valor -> Foi alterado para imprimir valor
-- Linha 61, Troco, o "for" estava errado, ou começa em 0 e faz i++ ou começa em 5 e faz i-- com as validações necessárias -> Foi alterado i=5 e i--
-- Linha 72, Troco, o "for" estava errado, ou começa em 0 e faz i++ ou começa em 5 e faz i-- com as validações necessárias -> Foi alterado i=5 e i--
-
+| Linha/Classe  | Problema | Solução |
+| ------------- | ------------- | ------------- |
+| 25/TicketMachine  | estava com 1, ao invés de i  | Foi alterado para i |
+| 48/TicketMachine  | estava imprimindo o salvo e não o valor  | Foi alterado para imprimir valor |
+| 61/Troco| Content Cell  | o "for" estava errado, ou começa em 0 e faz i++ ou começa em 5 e faz i-- com as validações necessárias | Foi alterado i=5 e i-- |
+| 72/Troco| Content Cell  | o "for" estava errado, ou começa em 0 e faz i++ ou começa em 5 e faz i-- com as validações necessárias | Foi alterado i=5 e i-- |
 *COMMIT: https://github.com/Pedraum789/Ticket-Machine/commit/038748dfa197d888310528c021393606e33c5901*
 
