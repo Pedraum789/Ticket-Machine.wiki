@@ -107,8 +107,9 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ## 1.4 Protótipos
 
 ### 1.4.1 Tela principal
+***#3 Erro documento***
 
-![Aspose Words a981a48e-c21f-4a5d-a0dc-9aae1533e1ef 022](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/8195eb5d-a684-47a8-ab24-6fa555b57ce7)
+![image](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/18826492-2d01-4eac-b71f-06929c44e0a9)
 
 ## 2 Projeto Orientado a Objetos
 
