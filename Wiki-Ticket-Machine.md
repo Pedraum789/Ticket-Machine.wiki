@@ -148,16 +148,8 @@ Tabela 2. Defeitos de código [Jones 2009].
 |Dados|<p>Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um</p><p>vetor/matriz).</p>|
 
 
-1. # **Referências**
+# **4 Referências**
 
 Pötter,  H.;  Schots,  M.  ,  2011.  InspectorX:  *Um  Jogo  para  o  Aprendizado  em  Inspeção  de Software*. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
-
 Jones, C., 2009. *Software Engineering Best Practices*, McGraw-Hill Inc., New York, USA.
-
 Shull, F., 1998. *Developing Techniques for Using Software Documents: A Series of Empirical Studies*, Ph.D. Thesis, University of Maryland, College Park.
-
-[ref1]: Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.003.png
-[ref2]: Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.009.png
-[ref3]: Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.021.png
-[ref4]: Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.025.png
-[ref5]: Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.026.png
