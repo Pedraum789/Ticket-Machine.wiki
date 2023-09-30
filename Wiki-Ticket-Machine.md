@@ -18,56 +18,28 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 
 
-1. ## ***Especificação dos Casos de Uso***
+## ***1.3 Especificação dos Casos de Uso***
 
-1. **CSU01 – Inserir dinheiro**
+*** 1.3.1 CSU01 – Inserir dinheiro***
 
 
 |**Identificador**|CSU01|
-| :- | :- |
+| -- | -- |
 |**Nome**|Inserir dinheiro|
+|**Atores**|Cliente|
+|**Sumário**|<p>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única</p><p>nota de papel-moeda.</p>|
+|**Complexidade**|Médio|
+|**Regras de Negócio**|N/D|
+|**Pré-condições**|N/D|
+|**Pós-condição**|O valor inserido é adicionado ao saldo total disponível.|
+|**Pontos de Inclusão**|N/D|
+|**Pontos de Extensão**|N/D|
 
-|**Atores**|Cliente|||
-| :- | :- | :- | :- |
-|**Sumário**|<p>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única</p><p>nota de papel-moeda.</p>|||
-|**Complexidade**||Médio||
-|**Regras de Negócio**|N/D|||
-|**Pré-condições**|N/D|||
-|**Pós-condição**|O valor inserido é adicionado ao saldo total disponível.|||
-|**Pontos de Inclusão**|N/D|||
-|**Pontos de Extensão**|N/D|||
-
-***unifjmartins***
-
-*2023-09-01 21:20:17*
-
-\--------------------------------------------
-
-Complexidade deveria ser fácil
-
-***unifjmartins***
-
-*2023-09-01 21:26:21*
-
-\--------------------------------------------
-
-Deve voltar ao passo 1 para o usuário inserir  novamente um papel-moeda
-
-***unifjmartins***
-
-*2023-09-01 21:28:15*
-
-\--------------------------------------------
-
-Deve ter saldo para poder solicitar o bilhete
-
-![ref1]![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.004.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.005.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.006.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.007.png)
-
-|**Fluxo Principal**||
-| :-: | :- |
+|**Fluxo Principal**|
+| -- | -- |
 |**Ações do Ator**|**Ações do Sistema**|
-|<p>1\. O Cliente insere uma nota de papel-</p><p>moeda.</p>||
-||<p>2\. O Sistema mostra uma mensagem</p><p>informando	para	o	Cliente	aguardar alguns instantes.</p>|
+|<p>1. O Cliente insere uma nota de papel-</p><p>moeda.</p>||
+||<p>2\. O Sistema mostra uma mensagem</p><p>informando	para o Cliente aguardar alguns instantes.</p>|
 ||<p>3\. O Sistema valida a nota de papel-moeda</p><p>inserida.</p>|
 ||<p>4\. O Sistema adiciona o valor ao saldo</p><p>disponível.</p>|
 ||<p>5\. O Sistema informa que a nota de papel-</p><p>moeda foi aceita.</p>|
