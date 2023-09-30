@@ -1,22 +1,18 @@
 TICKET MACHINE - INSPEÇÃO PROF. CALEBE DE PAULA BIANCHINI
 
-DATA DE ENTREGA: ---
-
-
-
-1. # **Engenharia de Requisitos**
+# **1. Engenharia de Requisitos**
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um  bilhete  quando  um  cliente  insere  a  quantia  correta  para  pagar  a  passagem.  As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
 
-1. ***Catálogo dos Atores***
+***1.1 Catálogo dos Atores***
 
 
 |**Ator**|**Descrição**|
-| :- | :- |
-|Cliente|Usuário da máquina de vender bilhetes.|
+| -- | -- |
+|Cliente | Usuário da máquina de vender bilhetes.|
 
 
-1. ![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.001.jpeg)***Diagrama dos Casos de Uso***
+***1.2 Diagrama dos Casos de Uso***
 
 ![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.002.png)
 
