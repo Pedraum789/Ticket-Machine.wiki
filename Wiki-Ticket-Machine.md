@@ -18,7 +18,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ## ***1.3 Especificação dos Casos de Uso***
 
-*** 1.3.1 CSU01 – Inserir dinheiro***
+***1.3.1 CSU01 – Inserir dinheiro***
 
 
 |**Identificador**|CSU01|
@@ -52,7 +52,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |3. O Cliente retira a nota de papel-moeda.||
 ||4. Volta ao passo 6 do Fluxo Principal.|
 
-*** 1.3.2 CSU02 – Solicitar bilhete***
+***1.3.2 CSU02 – Solicitar bilhete***
 
 |**Identificador**|CSU02|
 | - | - |
