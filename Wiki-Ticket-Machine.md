@@ -52,213 +52,84 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ||<p>1. O Sistema devolve a nota de papel-</p><p>moeda.</p>|
 ||<p>2. Enquanto o Cliente não retirar a nota de</p><p>papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.</p>|
 |3. O Cliente retira a nota de papel-moeda.||
-||4. Volta ao|passo 6|do Fluxo Principal.|
+||4. Volta ao passo 6 do Fluxo Principal.|
 
+*** 1.3.2 CSU02 – Solicitar bilhete***
 
-
-1. ![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.008.png)**CSU02 – Solicitar bilhete**
-
-
-|**Identificador**|CSU02|||
-| :- | :- | :- | :- |
-|**Nome**|Solicitar bilhete|||
-|**Atores**|Cliente|||
-|**Sumário**|Um único bilhete de transporte é impresso.|||
-|**Complexidade**|Fácil|||
-|**Regras de Negócio**|N/D|||
-|**Pré-condições**||N/D||
-|**Pós-condição**|Um bilhete é impresso e seu valor é debitado do saldo|||
-
+|**Identificador**|CSU02|
+| - | - |
+|**Nome**|Solicitar bilhete|
+|**Atores**|Cliente|
+|**Sumário**|Um único bilhete de transporte é impresso.|
+|**Complexidade**|Fácil|
+|**Regras de Negócio**|N/D|
+|**Pré-condições**|N/D|
+|**Pós-condição**|Um bilhete é impresso e seu valor é debitado do saldo|
 ||disponível.|
-| :- | :- |
 |**Pontos de Inclusão**|N/D|
 |**Pontos de Extensão**|N/D|
 
-***unifjmartins***
-
-*2023-09-01 21:29:37*
-
-\--------------------------------------------
-
-Ter valor disponível para ser retirado
-
-![ref2]![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.010.png)
 
 |**Fluxo Principal**||
-| :-: | :- |
+| - | - |
 |**Ações do Ator**|**Ações do Sistema**|
-|<p>1\. O Cliente solicita impressão do bilhete</p><p>de transporte.</p>||
-||<p>2\. O Sistema verifica o saldo e emite o</p><p>bilhete.</p>|
-||<p>3\. O sistema informa o saldo atual. Caso</p><p>de Uso é encerrado.</p>|
-
+|<p>1. O Cliente solicita impressão do bilhete</p><p>de transporte.</p>||
+||<p>2. O Sistema verifica o saldo e emite o</p><p>bilhete.</p>|
+||<p>3. O sistema informa o saldo atual. Caso</p><p>de Uso é encerrado.</p>|
 
 |**Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.**||
-| :- | :- |
+| - | - |
 |**Ações do Ator**|**Ações do Sistema**|
-||<p>1\. O Sistema informa que o saldo é</p><p>insuficiente.</p>|
-||2\. Volta ao passo 3 do Fluxo Principal.|
-
-
+||<p>1. O Sistema informa que o saldo é</p><p>insuficiente.</p>|
+||2. Volta ao passo 3 do Fluxo Principal.|
 
 **1.3.2 CSU03 – Solicitar troco**
 
-
-|**Identificador**|CSU03|||
-| :- | :- | :- | :- |
-|**Nome**|Solicitar troco|||
-|**Atores**|Cliente|||
-|**Sumário**|<p>O troco é devolvido. Vale ressaltar que o troco também é em</p><p>nota de papel-moeda.</p>|||
-|**Complexidade**|Fácil|||
-|**Regras de Negócio**|N/D|||
-|**Pré-condições**||N/D||
-|**Pós-condição**|<p>O valor em nota de papel-moeda é devolvido e o saldo</p><p>disponível é zerado.</p>|||
-|**Pontos de Inclusão**|N/D|||
-|**Pontos de Extensão**|N/D|||
-
+|**Identificador**|CSU03|
+| - | - |
+|**Nome**|Solicitar troco|
+|**Atores**|Cliente|
+|**Sumário**|<p>O troco é devolvido. Vale ressaltar que o troco também é em</p><p>nota de papel-moeda.</p>|
+|**Complexidade**|Fácil|
+|**Regras de Negócio**|N/D|
+|**Pré-condições**|N/D|
+|**Pós-condição**|<p>O valor em nota de papel-moeda é devolvido e o saldo</p><p>disponível é zerado.</p>|
+|**Pontos de Inclusão**|N/D|
+|**Pontos de Extensão**|N/D|
 
 |**Fluxo Principal**||
-| :-: | :- |
+| - | - |
 |**Ações do Ator**|**Ações do Sistema**|
-|<p>1\. O Cliente solicita devolução do saldo</p><p>restante como troco.</p>||
-||<p>2\. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-</p><p>moeda.</p>|
-||3\. O Sistema zera o valor do saldo.|
-||<p>3\. O sistema informa o saldo atual. Caso</p><p>de Uso é encerrado.</p>|
+|<p>1. O Cliente solicita devolução do saldo</p><p>restante como troco.</p>||
+||<p>2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-</p><p>moeda.</p>|
+||3. O Sistema zera o valor do saldo.|
+||<p>3. O sistema informa o saldo atual. Caso</p><p>de Uso é encerrado.</p>|
 
-***unifjmartins***
 
-*2023-09-01 21:32:24*
+## 1.4 Protótipos
 
-\--------------------------------------------
+### 1.4.1 Tela principal
 
-Falta mostrar o valor da passagem para o usuário saber quanto ele deve colocar de saldo para obter a passagem
 
-***unifjmartins***
+## 2 Projeto Orientado a Objetos
 
-*2023-09-01 21:33:35*
+### 2.1 Diagrama de Classes Principal
 
-\--------------------------------------------
+### 2.2 Diagrama de Classes de interação
 
-Na especificação do caso de uso não fala que o usuário deve inserir no sistema o valor que ele irá depositar
+### 2.3 Diagrama de Seqüência – Inserir dinheiro
 
-***unifjmartins***
+### 2.4 Diagrama de Seqüência – Solicitar bilhete
 
-*2023-09-01 21:46:31*
+### 2.5 Diagrama de Seqüência – Solicitar troco
 
-\--------------------------------------------
+# **3 Inspeção**
 
-protótipo não condiz com o formato passado na descrição do caso de uso
-
-***unifjmartins***
-
-*2023-09-01 22:01:31*
-
-\--------------------------------------------
-
-Apenas tem a interação de troco, falta as outras
-
-***unifjmartins***
-
-*2023-09-01 22:02:59*
-
-\--------------------------------------------
-
-Está errado por conta do comentário acima
-
-***unifjmartins***
-
-*2023-09-01 22:08:34*
-
-\--------------------------------------------
-
-Falta a ação de validação do papel-moeda
-
-***unifjmartins***
-
-*2023-09-01 22:30:38*
-
-\--------------------------------------------
-
-GetSaldo está sendo utilizado junto com o saldo do usuário e o saldo da maquina
-1. ## ![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.011.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.012.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.013.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.014.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.015.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.016.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.017.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.018.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.019.png)***Protótipos***
-
-1. ![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.020.png)![ref3]**Tela principal**
-
-Saldo Atual
-
-R$ 2,00
-
-Valor
-
-Inserir
-
-Emitir
-
-Troco
-
-**Sistema de Emissão de Passagens**
-
-![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.022.png)
-
-
-
-1. # ![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.023.png)**Projeto Orientado a Objetos**
-
-1. ## ***Diagrama de Classes Principal***
-
-![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.024.jpeg)
-
-
-
-1. ![ref4]![ref5]***Diagrama de Classes de interação***
-
-![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.027.png)
-
-***unifjmartins***
-
-*2023-09-01 22:04:06*
-
-\--------------------------------------------
-
-getSaldo está como uma ação porém no primeiro diagrama ele não tem a ação que ele faz
-
-***unifjmartins***
-
-*2023-09-01 22:19:27*
-
-\--------------------------------------------
-
-getSaldo está como uma ação porém no primeiro diagrama ele não tem a ação que ele faz
-
-***unifjmartins***
-
-*2023-09-01 22:09:09*
-
-\--------------------------------------------
-
-Falta a ação de validar o papel-moeda
-1. ## ![ref4]![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.028.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.029.png)![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.030.png)***Diagrama de Seqüência – Inserir dinheiro***
-
-![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.031.png)
-
-
-1. ![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.032.png)***Diagrama de Seqüência – Solicitar bilhete***
-
-![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.033.png)
-
-
-1. ## ![ref5]***Diagrama de Seqüência – Solicitar troco***
-
-![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.034.jpeg)
-
-É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
-
-1. # **Inspeção**
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente  onde  foram  encontrados.  Classifique  os  defeitos  por  categoria  (veja  tabela abaixo) e quanto à severidade (baixa/média/alta).
 
 Tabela 1. Defeitos de requisitos [Shull 1998].
-
 |**Tipos de Defeito**|**Descrição**|
-| :- | :- |
+| - | - |
 |Omissão|<p>Deve-se à omissão ou negligência de alguma informação necessária ao</p><p>desenvolvimento do software.</p>|
 |Ambiguidade|<p>Ocorre quando uma determinada informação não é bem definida, permitindo assim uma interpretação subjetiva, que pode levar a múltiplas</p><p>interpretações.</p>|
 |Fato incorreto|<p>Informações dos artefatos do sistema que são contraditórias com o</p><p>conhecimento que se tem do domínio da aplicação.</p>|
@@ -266,9 +137,8 @@ Tabela 1. Defeitos de requisitos [Shull 1998].
 |Informação estranha|<p>Informação desnecessária incluída nos requisitos do software que esta</p><p>sendo desenvolvido</p>|
 
 Tabela 2. Defeitos de código [Jones 2009].
-
 |**Tipos de Defeito**|**Descrição**|
-| :- | :- |
+| - | - |
 |Comissão|<p>Ocorre quando existe algum segmento de código que foi implementado incorretamente, i.e., cuja implementação é diferente do que foi</p><p>especificado.</p>|
 |Inicialização|Ocorre quando se tenta acessar uma variável que não foi inicializada.|
 |Computação|Similar ao defeito de comissão; ocorre quando um valor é definido erroneamente para uma variável.|
