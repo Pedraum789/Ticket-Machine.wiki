@@ -46,13 +46,13 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ||<p>6\. O sistema informa o saldo atual. Caso</p><p>de Uso é encerrado.</p>|
 
 
-|**Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.**||||
-| :- | :- | :- | :- |
-|**Ações do Ator**|**Ações do Sistema**|||
-||<p>1\. O Sistema devolve a nota de papel-</p><p>moeda.</p>|||
-||<p>2\. Enquanto o Cliente não retirar a nota de</p><p>papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.</p>|||
-|3\. O Cliente retira a nota de papel-moeda.||||
-||4\. Volta ao|passo 6|do Fluxo Principal.|
+|**Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.**||
+| -- | -- |
+|**Ações do Ator**|**Ações do Sistema**|
+||<p>1. O Sistema devolve a nota de papel-</p><p>moeda.</p>|
+||<p>2. Enquanto o Cliente não retirar a nota de</p><p>papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.</p>|
+|3. O Cliente retira a nota de papel-moeda.||
+||4. Volta ao|passo 6|do Fluxo Principal.|
 
 
 
