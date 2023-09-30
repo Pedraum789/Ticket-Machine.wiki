@@ -14,9 +14,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ***1.2 Diagrama dos Casos de Uso***
 
-![](Aspose.Words.a981a48e-c21f-4a5d-a0dc-9aae1533e1ef.002.png)
-
-
+![Aspose Words a981a48e-c21f-4a5d-a0dc-9aae1533e1ef 001](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/ba5a1b84-64c6-4175-ba3e-a6666363f65c)
 
 ## ***1.3 Especificação dos Casos de Uso***
 
@@ -110,18 +108,24 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ### 1.4.1 Tela principal
 
+![Aspose Words a981a48e-c21f-4a5d-a0dc-9aae1533e1ef 022](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/8195eb5d-a684-47a8-ab24-6fa555b57ce7)
 
 ## 2 Projeto Orientado a Objetos
 
 ### 2.1 Diagrama de Classes Principal
+![Aspose Words a981a48e-c21f-4a5d-a0dc-9aae1533e1ef 024](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/9f13d735-c1da-4188-bdf0-a03d09caab65)
 
 ### 2.2 Diagrama de Classes de interação
+![Aspose Words a981a48e-c21f-4a5d-a0dc-9aae1533e1ef 027](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/f5773b51-5b06-4927-97bf-71ad7e3c8e25)
 
 ### 2.3 Diagrama de Seqüência – Inserir dinheiro
+![Aspose Words a981a48e-c21f-4a5d-a0dc-9aae1533e1ef 031](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/9884e32c-89f3-4fb8-ac70-75f9258eef68)
 
 ### 2.4 Diagrama de Seqüência – Solicitar bilhete
+![Aspose Words a981a48e-c21f-4a5d-a0dc-9aae1533e1ef 033](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/1c587e9d-0fd9-4e1a-a3b4-de3fc65bfb93)
 
 ### 2.5 Diagrama de Seqüência – Solicitar troco
+![Aspose Words a981a48e-c21f-4a5d-a0dc-9aae1533e1ef 034](https://github.com/Pedraum789/Ticket-Machine/assets/35739467/e48d42bb-f37a-4ce8-8631-9caf63394c3d)
 
 # **3 Inspeção**
 
